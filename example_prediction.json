@@ -1,0 +1,13 @@
+{
+  "input": {
+    "vehicle_speed_kmh": 100,
+    "visibility_m": 800,
+    "road_surface_wet": 1,
+    "light_night": 1,
+    "num_vehicles": 2,
+    "alcohol_involved": 0,
+    "driver_age": 45,
+    "seatbelt_used": 0
+  },
+  "predicted_severity_score": 4.801392960585942
+}
